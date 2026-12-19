@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@ignacio-chiazzo](https://github.com/ignacio-chiazzo) in [ignacio-chiazzo/Algorithms-Leetcode-Javascript](https://github.com/ignacio-chiazzo/Algorithms-Leetcode-Javascript).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # Algorithms-Javascript
 
 Solutions of algorithm problems using Javascript.  https://ignacio-chiazzo.github.io/Algorithms-Leetcode-Javascript/
